@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git remote *)",
+      "Bash(gh api *)",
+      "Bash(git ls-tree *)",
+      "Bash(git push *)",
+      "Bash(git fetch *)",
+      "Bash(git worktree *)",
+      "Bash(dig +short www.majidalee.dev CNAME)",
+      "Bash(dig +short www.majidalee.dev A)",
+      "Bash(dig +short majidalee.dev A)",
+      "Bash(openssl s_client -servername www.majidalee.dev -connect www.majidalee.dev:443)",
+      "Bash(openssl x509 *)",
+      "Bash(curl -sI https://www.majidalee.dev)",
+      "Bash(curl -sI https://majidalee.dev)",
+      "mcp__upwork__upwork__manage_proposals",
+      "mcp__upwork__upwork__confirm_preview",
+      "mcp__upwork__upwork__get_tool_help",
+      "mcp__upwork__upwork__list_freelancer_proposals",
+      "mcp__upwork__upwork__get_freelancer_dashboard",
+      "mcp__upwork__upwork__find_jobs",
+      "Bash(code *)"
+    ]
+  }
+}
